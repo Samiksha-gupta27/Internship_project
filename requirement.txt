@@ -1,0 +1,27 @@
+# Core dependencies
+numpy==1.26.5
+pandas==2.1.0
+opencv-python==4.8.1.78
+matplotlib==3.8.0
+scipy==1.12.2
+
+# YOLOv8 (Ultralytics)
+ultralytics==8.1.0
+
+# DeepSORT dependencies
+torch==2.2.0
+torchvision==0.17.1
+scikit-learn==1.3.2
+scikit-image==0.21.0
+
+# Streamlit dashboard
+streamlit==1.26.0
+plotly==5.19.0
+Pillow==10.0.1
+
+# Video processing
+imageio==2.31.2
+tqdm==4.66.1
+
+# Optional (for logging / saving output)
+python-dateutil==2.8.2
