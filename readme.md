@@ -28,8 +28,7 @@ Traffic congestion and accidents are major urban challenges. Traditional traffic
 
 ## Methodology
 
-### 1. Dataset
-- **DATS_2022** dataset: Traffic videos and annotated frames.  
+### 1. Dataset 
 - Classes include: `car, bus, truck, autorickshaw, motorcycle, scooter, tempo`, and others.  
 - Annotations are in Pascal VOC XML format.
 
@@ -99,4 +98,5 @@ streamlit run app.py
 - Integrate cloud-based storage and analytics for multiple camera feeds.
 - Automatic classification of incidents (accident, breakdown, jam).
 - Edge deployment on devices like Jetson Nano or Raspberry Pi.
+
 - Advanced predictive analytics for traffic management.
